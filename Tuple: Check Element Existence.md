@@ -10,8 +10,12 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+<img width="406" height="146" alt="image" src="https://github.com/user-attachments/assets/6c2de7fa-ed75-49ac-8c77-df3e823ea091" />
 
-## Output
 
-## Result
+## Output:
+<img width="202" height="72" alt="image" src="https://github.com/user-attachments/assets/0c0cc7f9-c639-4cf0-a9c9-d2d4a329349b" />
+
+
+## Result:
+Thus, the Python program to check whether the elements 'n' and 8 exist in a given tuple using the in operator was written and executed successfully.
