@@ -13,8 +13,12 @@ To write a Python program to check whether the string `"google"` is a **palindro
 
 ## 🧾 Program
 
-Add code here
+<img width="600" height="267" alt="image" src="https://github.com/user-attachments/assets/9d484acd-2fb5-4752-be0f-be4184c9e08f" />
 
-## Output
 
-## Result
+## Output:
+<img width="402" height="67" alt="image" src="https://github.com/user-attachments/assets/03598576-4c78-4fa0-a408-3e2cf3bbaba3" />
+
+
+## Result:
+Thus, the Python program to check whether the string "google" is a palindrome without using built-in palindrome checking functions was written and executed successfully.
